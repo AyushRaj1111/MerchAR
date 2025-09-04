@@ -1,0 +1,12 @@
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Virtual environment
+ec/venv/
+
+# Database
+ec/db.sqlite3
+
+# VS Code settings
+.vscode/
